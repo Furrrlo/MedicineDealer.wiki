@@ -23,16 +23,18 @@ La richiesta deve includere un `Authorization` Header o un Cookie di sessione.
 </thead>
 <tbody>
   <tr>
-      <td>event</td>
+      <td>nuovo_evento</td>
       <td>body</td>
       <td>Evento da inserire</td>
       <td>yes</td>
       <td>
 
 ```xml
-<xs:complexType name="modifica_evento">
+<xs:element name="nuovo_evento">
   <xs:sequence>
-    <xs:element name="aic_farmaco" minOccurs="0">
+    <xs:element name="id_porta_medicine" type="id"/>
+
+    <xs:element name="aic_farmaco"/>
       <xs:simpleType>
         <xs:restriction base="xs:string">
           <xs:pattern value="[0-9]"/>
@@ -41,62 +43,54 @@ La richiesta deve includere un `Authorization` Header o un Cookie di sessione.
       </xs:simpleType>
     </xs:element>
 
-    <xs:element name="data" type="xs:date" minOccurs="0"/>
+    <xs:element name="data" type="xs:date"/>
 
-    <xs:choice minOccurs="0">
-      <xs:element name="elimina_cadenza"/>
-      <xs:element name="cadenza">
-        <xs:complexType>
-          <xs:sequence>
-            <xs:element name="intervallo" type="xs:integer"/>
-
-            <xs:choice>
-              <xs:element name="giornaliera"/>
-
-              <xs:element name="settimanale">
-                <xs:complexType name="settimana">
-                  <xs:all>
-                    <xs:element name="lunedi" type="xs:boolean"/>
-                    <xs:element name="martedi" type="xs:boolean"/>
-                    <xs:element name="mercoledi" type="xs:boolean"/>
-                    <xs:element name="giovedi" type="xs:boolean"/>
-                    <xs:element name="venerdi" type="xs:boolean"/>
-                    <xs:element name="sabato" type="xs:boolean"/>
-                    <xs:element name="domenica" type="xs:boolean"/>
-                  </xs:all>
-                </xs:complexType>
-              </xs:element>
-
-            </xs:choice>
-
-            <xs:choice minOccurs="0">
-              <xs:element name="fine" type="fine_cadenza"/>
-                <xs:complexType name="fine_cadenza">
-                  <xs:choice>
-                    <xs:element name="data" type="xs:date"/>
-                    <xs:element name="occorenze" type="xs:integer"/>
-                  </xs:choice>
-                </xs:complexType>
-              </xs:element>
-              
-              <xs:element name="elimina_fine"/>
-            </xs:choice>
-
-          </xs:sequence>
-        </xs:complexType>
-      </xs:element>
-    </xs:choice>
-
-    <xs:element name="orari" minOccurs="0">
+    <xs:element name="cadenza" minOccurs="0"/>
       <xs:complexType>
         <xs:sequence>
-          <xs:element name="ora" type="xs:time" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="intervallo" type="xs:integer"/>
+
+          <xs:choice>
+            <xs:element name="giornaliera"/>
+
+            <xs:element name="settimanale"/>
+              <xs:complexType>
+                <xs:all>
+                  <xs:element name="lunedi" type="xs:boolean"/>
+                  <xs:element name="martedi" type="xs:boolean"/>
+                  <xs:element name="mercoledi" type="xs:boolean"/>
+                  <xs:element name="giovedi" type="xs:boolean"/>
+                  <xs:element name="venerdi" type="xs:boolean"/>
+                  <xs:element name="sabato" type="xs:boolean"/>
+                  <xs:element name="domenica" type="xs:boolean"/>
+                </xs:all>
+              </xs:complexType>
+            </xs:element/>
+          </xs:choice>
+
+          <xs:element name="fine" minOccurs="0">
+            <xs:complexType>
+              <xs:choice>
+                <xs:element name="data" type="xs:date"/>
+                <xs:element name="occorenze" type="xs:integer"/>
+              </xs:choice>
+            </xs:complexType>
+          </xs:element>
+
+        </xs:sequence>
+      </xs:complexType>
+    </xs:element>
+
+    <xs:element name="orari">
+      <xs:complexType>
+        <xs:sequence>
+          <xs:element name="ora" type="xs:time" maxOccurs="unbounded"/>
         </xs:sequence>
       </xs:complexType>
     </xs:element>
 
   </xs:sequence>
-</xs:complexType>
+</xs:element>
 ```
 </td>
   </tr>
