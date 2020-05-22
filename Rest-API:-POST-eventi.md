@@ -32,8 +32,6 @@ La richiesta deve includere un `Authorization` Header o un Cookie di sessione.
 ```xml
 <xs:complexType name="modifica_evento">
   <xs:sequence>
-    <xs:element name="id" type="id"/>
-
     <xs:element name="aic_farmaco" minOccurs="0">
       <xs:simpleType>
         <xs:restriction base="xs:string">
