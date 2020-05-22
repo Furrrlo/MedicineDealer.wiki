@@ -1,4 +1,3 @@
-## Server
 Il server si occuperà dello scambio di messaggi tra i porta medicine e le applicazioni utente.
 
 Si comporrà quindi di un'architettura [three-tier](https://it.wikipedia.org/wiki/Architettura_three-tier): verrà utilizzato un DBMS per la persistenza delle informazioni a cui solo il server avrà accesso, mentre i client (ovvero porta medicine e applicazioni utente) accederanno ad esse passando per l'interfaccia esposta dal server.
