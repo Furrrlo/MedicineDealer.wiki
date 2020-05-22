@@ -1,4 +1,3 @@
-## Porta Medicine
 I portamedicine sono composti da una scatola simile a un normale portamedicine, a cui vengono poi aggiunti:
 * un led per slot per indicare se la medicina contentuta deve essere assunta
 * un meccanismo per rilevare quando uno slot è stato aperto
