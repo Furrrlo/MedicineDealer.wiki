@@ -2,10 +2,6 @@ Effettua la login
 ### Descrizione
 Consente di effettuare il login di un utente per gestire i porta medicine associati.
 
-Assicurarsi che i valori relativi al content-type siano conformi a quanto previsto:
-* consumes: - application/xml
-* produces: - application/xml
-
 ### Parametri
 | Nome | Located in | Descrizione | Richiesto | Schema |
 | :--- | :--- | :--- | :--- | :--- |
