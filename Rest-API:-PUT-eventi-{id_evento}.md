@@ -63,7 +63,7 @@ La richiesta deve includere un `Authorization` Header o un Cookie di sessione.
               <xs:element name="giornaliera"/>
 
               <xs:element name="settimanale">
-                <xs:complexType name="settimana">
+                <xs:complexType>
                   <xs:all>
                     <xs:element name="lunedi" type="xs:boolean"/>
                     <xs:element name="martedi" type="xs:boolean"/>
@@ -80,7 +80,7 @@ La richiesta deve includere un `Authorization` Header o un Cookie di sessione.
 
             <xs:choice minOccurs="0">
               <xs:element name="fine" type="fine_cadenza"/>
-                <xs:complexType name="fine_cadenza">
+                <xs:complexType>
                   <xs:choice>
                     <xs:element name="data" type="xs:date"/>
                     <xs:element name="occorenze" type="xs:integer"/>
