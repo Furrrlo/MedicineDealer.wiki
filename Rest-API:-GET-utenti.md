@@ -1,4 +1,6 @@
+## GET /utenti
 Effettua la login
+
 ### Descrizione
 Consente di effettuare il login di un utente per gestire i porta medicine associati.
 
