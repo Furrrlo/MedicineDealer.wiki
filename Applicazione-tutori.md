@@ -1,4 +1,3 @@
-## Applicazione tutori
 Utilizzando un API rest, sarebbe possibile realizzare applicazioni native per ogni piattaforma (Android, iOS, Desktop).
 Tuttavia, per iniziare abbiamo optato per la realizzazione di una webapp.
 
