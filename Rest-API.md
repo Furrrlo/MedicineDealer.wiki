@@ -7,8 +7,8 @@
 ### Porta medicine
 | HTTP Method  | Url | Breve descrizione
 | :--- | :--- | :--- |
-| `GET` | `/porta_medicine` | [Restituisce i porta medicine dell'utente]() |
-| `POST` | `/porta_medicine/{cod_invito}` | [Associa un porta medicine all'utente]() |
+| `GET` | `/porta_medicine` | [Restituisce i porta medicine dell'utente](Rest-API%3A-GET-porta_medicine) |
+| `POST` | `/porta_medicine/{cod_invito}` | [Associa un porta medicine all'utente](Rest-API%3A-POST-porta_medicine-%7Bcod_invito%7D) |
 ### Eventi
 | HTTP Method  | Url | Breve descrizione
 | :--- | :--- | :--- |
