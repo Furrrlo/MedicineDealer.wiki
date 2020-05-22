@@ -2,8 +2,8 @@
 ### Utenti
 | HTTP Method  | Url | Breve descrizione
 | :--- | :--- | :--- |
-| `GET` | `/utenti` | [Effettua la login](Rest-API:-GET-utenti) |
-| `POST` | `/utenti` | [Registra un nuovo utente](Rest-API:-POST-utenti) |
+| `GET` | `/utenti` | [Effettua la login](Rest-API%3A-GET-utenti) |
+| `POST` | `/utenti` | [Registra un nuovo utente](Rest-API%3A-POST-utenti) |
 ### Porta medicine
 | HTTP Method  | Url | Breve descrizione
 | :--- | :--- | :--- |
