@@ -12,7 +12,7 @@
 ### Eventi
 | HTTP Method  | Url | Breve descrizione
 | :--- | :--- | :--- |
-| `GET` | `/eventi` | [Restituisce gli eventi dell'utente]() |
+| `GET` | `/eventi` | [Restituisce gli eventi dell'utente](Rest-API%3A-GET-eventi) |
 | `POST` | `/eventi` | [Aggiunge un nuovo evento]() |
 | `PUT` | `/eventi/{id_evento}` | [Modifica l'evento dato]() |
 ### Farmaci
