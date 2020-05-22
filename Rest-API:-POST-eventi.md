@@ -132,7 +132,3 @@ La richiesta deve includere un `Authorization` Header o un Cookie di sessione.
   </tr>
 </tbody>
 </table>
-
-### Query
-```sql
-```
