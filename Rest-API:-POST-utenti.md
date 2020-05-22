@@ -26,15 +26,15 @@ Assicurarsi che i valori relativi al content-type siano conformi a quanto previs
 
 ```xml
 <xs:element name="registrazione">
-    <xs:complexType>
-        <xs:all>
-            <xs:element name="nome" type="xs:string"/>
-            <xs:element name="cognome" type="xs:string"/>
-            <xs:element name="email" type="email"/>
-            <xs:element name="data_nascita" type="xs:date"/>
-            <xs:element name="password" type="password"/>
-        </xs:all>
-    </xs:complexType>
+  <xs:complexType>
+    <xs:all>
+      <xs:element name="nome" type="xs:string"/>
+      <xs:element name="cognome" type="xs:string"/>
+      <xs:element name="email" type="email"/>
+      <xs:element name="data_nascita" type="xs:date"/>
+      <xs:element name="password" type="password"/>
+    </xs:all>
+  </xs:complexType>
 </xs:element>
 ```
 </td>
