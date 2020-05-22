@@ -18,4 +18,4 @@
 ### Farmaci
 | HTTP Method  | Url | Breve descrizione
 | :--- | :--- | :--- |
-| `GET` | `/farmaci/{nome}` | [Restituisce i farmaci per il nome dato]() |
+| `GET` | `/farmaci/{nome}` | [Restituisce i farmaci per il nome dato](Rest-API%3A-GET-farmaci-%7Bnome%7D) |
