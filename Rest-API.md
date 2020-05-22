@@ -13,8 +13,8 @@
 | HTTP Method  | Url | Breve descrizione
 | :--- | :--- | :--- |
 | `GET` | `/eventi` | [Restituisce gli eventi dell'utente](Rest-API%3A-GET-eventi) |
-| `POST` | `/eventi` | [Aggiunge un nuovo evento]() |
-| `PUT` | `/eventi/{id_evento}` | [Modifica l'evento dato]() |
+| `POST` | `/eventi` | [Aggiunge un nuovo evento](Rest-API%3A-POST-eventi) |
+| `PUT` | `/eventi/{id_evento}` | [Modifica l'evento dato](Rest-API%3A-PUT-eventi-%7Bid_evento%7D) |
 ### Farmaci
 | HTTP Method  | Url | Breve descrizione
 | :--- | :--- | :--- |
