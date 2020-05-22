@@ -22,6 +22,16 @@ La richiesta deve includere un `Authorization` Header o un Cookie di sessione.
 </thead>
 <tbody>
   <tr>
+      <td>id_evento</td>
+      <td>path</td>
+      <td>ID dell'evento da modificare</td>
+      <td>yes</td>
+      <td>
+
+`xs:integer`
+</td>
+  </tr>
+  <tr>
       <td>modifica_evento</td>
       <td>body</td>
       <td>Parametri dell'evento da modificare</td>
