@@ -1,4 +1,6 @@
-## Rest API
+Le grammatiche delle varie richieste e risposte possono anche essere trovati [qui](../tree/master/src/main/resources/schema/web-service).
+
+## Endpoint
 ### Utenti
 | HTTP Method  | Url | Breve descrizione
 | :--- | :--- | :--- |
