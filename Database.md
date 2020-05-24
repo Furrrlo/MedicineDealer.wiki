@@ -7,4 +7,4 @@
 ## Schema logico
 
 ## Schema fisico
-Lo schema fisico effettivamente utilizzato si trova [qui](src/main/resources/db/migration)
+Lo schema fisico effettivamente utilizzato si trova [qui](../src/main/resources/db/migration)
