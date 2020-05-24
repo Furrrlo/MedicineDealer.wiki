@@ -5,7 +5,6 @@ Consente di associare un utente ad un dato porta medicine.
 Associa un porta medicine ad un utente tramite codice di invito del porta medicine.
 
 Assicurarsi che i valori relativi al content-type siano conformi a quanto previsto:
-* consumes: `application/xml`
 * produces: `application/xml`
 
 ### Parametri
