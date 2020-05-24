@@ -21,4 +21,4 @@ Assunzioni(ID, data, ora, data_assunzione, ora_assunzione, id_evento*)
 ```
 
 ## Schema fisico
-Lo schema fisico effettivamente utilizzato si trova [qui](../tree/master/src/main/resources/db/migration)
+Lo schema fisico effettivamente utilizzato si trova [qui](../tree/master/src/main/resources/db/migration).
