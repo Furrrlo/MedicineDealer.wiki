@@ -2,7 +2,7 @@
 Restituisce gli eventi dell'utente
 
 ### Descrizione
-Consente di avere l’elenco con le relative occorrenze di eventi relativi al porta medicine richiesto che hanno occorrenze durante il periodo temporale specificato.
+Consente di avere l’elenco di eventi con le relative occorrenze del porta medicine richiesto che avvengono durante il periodo temporale specificato.
 
 Assicurarsi che i valori relativi al content-type siano conformi a quanto previsto:
 * produces: `application/xml`
