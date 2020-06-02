@@ -5,5 +5,5 @@ Ci proponiamo quindi di sviluppare un dispositivo composto da una scatola simile
 
 Il progetto presenterà un'architettura divisa in tre parti:
 * [un server centrale](server)
-* [le scatole delle medicine](portamedicine)
-* [applicazioni utilizzata dai tutori](applicazione)
+* [le scatole delle medicine](Porta-Medicine)
+* [applicazioni utilizzata dai tutori](Applicazione-tutori)
