@@ -18,6 +18,6 @@ Si potrebbero adottare quindi due vie:
 
 Abbiamo deciso di adottare la seconda via. 
 
-La prima infatti risulterebbe in un costante scambio di grandi quantità di informazioni. l'API Rest, essendo stateless, non avrebbe idea dello stato di ogni porta medicine e quindi sarebbe costretto a reinviare ogni volta l'intera configurazione. 
+La prima infatti risulterebbe in un costante scambio di grandi quantità di informazioni. L'API Rest, essendo stateless, non avrebbe idea dello stato di ogni porta medicine e quindi sarebbe costretto a reinviare ogni volta l'intera configurazione. 
 
 Nel secondo invece la configurazione sarebbe mandata completa solo all'apertura della connessione. Dopodiché il server manderebbe solo gli effettivi cambiamenti. Questo perché andremo a utilizzare il TCP, un protocollo connesso e affidabile, e quindi il server ha la sicurezza che il client abbia ricevuto tutti i messaggi precedenti e quindi le due configurazioni sono sincronizzate.
