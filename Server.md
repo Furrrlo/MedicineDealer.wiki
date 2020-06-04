@@ -11,6 +11,7 @@ Verrà quindi esposto un web-service con un API Rest per potere fornire le infor
 La comunicazione con i porta medicine, invece, dovrà essere bidirezionale. Con questo si intende che:
 * i portamedicine devono spedire al server tutte le assunzioni
 * il server deve comunicare a i portamedicine eventuali cambiamenti nelle configurazioni delle assunzioni
+
 Si potrebbero adottare quindi due vie:
 * utilizzare sempre un API rest, facendo operazioni di polling a intervallo costante dai porta medicine. Questo significa che ogni portamedicine dovrebbe effettuare a intervallo costante, ad esempio 1 volta ogni 5 minuti, una serie di richieste all'API per ottenere i dati necessari.
 * utilizzare un socket, aperto dal portamedicine al suo avvio e mantenuto aperto fino al suo spegnimento. Il server potrebbe quindi comunicare informazioni al portamedicine nell'esatto istante in cui si ha un cambiamento.
